@@ -6,6 +6,7 @@ import Page from "@/components/page.astro";
 import PillLink from "@/components/pill-link.astro";
 import { apps } from "@/data/apps";
 import { articles } from "@/data/articles";
+import { CONTACT_EMAIL } from "@/data/contact";
 import { home, homePaths } from "@/data/home";
 import { socials } from "@/data/socials";
 import type { Locale } from "@/i18n";
@@ -16,6 +17,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const text = home[locale];
+const contactHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(text.contact.subject)}`;
 ---
 
 <Page
@@ -242,6 +244,20 @@ const text = home[locale];
             )}
           </article>
         ))}
+    </div>
+
+    <div class="mt-10 flex flex-col items-center gap-4 text-center">
+      <p
+        class="text-pretty text-sm text-zinc-600 leading-relaxed dark:text-zinc-400"
+      >
+        {text.contact.lead}
+      </p>
+      <a
+        class="inline-flex items-center justify-center rounded-full bg-zinc-900 px-5 py-2.5 font-medium text-sm text-white shadow-sm hover:bg-zinc-800 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-200"
+        href={contactHref}
+      >
+        {text.contact.label}
+      </a>
     </div>
   </section>
 

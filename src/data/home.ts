@@ -11,6 +11,8 @@ interface Work {
 interface Home {
   appsTitle: string;
   articlesTitle: string;
+  // The line and the mail button under the work cards.
+  contact: { label: string; lead: string; subject: string };
   description: string;
   details: string;
   imageAlt: (app: string) => string;
@@ -66,6 +68,11 @@ export const home: Record<Locale, Home> = {
     imageAlt: (app) => `${app}の紹介画像`,
     repoLabel: (app) => `${app}のGitHubリポジトリ`,
     legal: "特定商取引法に基づく表記",
+    contact: {
+      lead: "お仕事のご相談はメールでお送りください。",
+      label: "メールで相談する",
+      subject: "お仕事のご相談",
+    },
     newTab: newTab.ja,
     works: [
       {
@@ -113,6 +120,11 @@ export const home: Record<Locale, Home> = {
     imageAlt: (app) => `${app} preview image`,
     repoLabel: (app) => `${app} on GitHub`,
     legal: "Legal notice (Japanese)",
+    contact: {
+      lead: "To talk about work, send me an email.",
+      label: "Email me",
+      subject: "Work inquiry",
+    },
     newTab: newTab.en,
     works: [
       {
