@@ -33,6 +33,7 @@ const tags = [
   "Svelte",
   "EmDash",
   "Hono",
+  "NestJS",
   "Convex",
   "Local-First",
   "Clerk",
