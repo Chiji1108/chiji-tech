@@ -60,7 +60,7 @@ export const home: Record<Locale, Home> = {
     intro: [
       "身近な人の悩みを解決するサービス開発が生き甲斐です。",
       "昔からモノづくりが好きで、それに関連した技術を学ぶこともラブです。",
-      "ちなみに一番美しいと思ってる言語はSwiftで、推しのクラウドはCloudflareです。",
+      "ちなみに一番美しいと思ってる言語はSwiftです。",
       "開発以外の趣味はサウナとドライブとシェアラウンジです。",
     ],
     other: { href: homePaths.en, label: "English" },
@@ -111,7 +111,7 @@ export const home: Record<Locale, Home> = {
     intro: [
       "Building services that solve problems for the people around me is what I live for.",
       "I have always loved making things, and I love learning the technology behind them too.",
-      "The language I find most beautiful, by the way, is Swift, and my favorite cloud is Cloudflare.",
+      "The language I find most beautiful, by the way, is Swift.",
       "Outside of development, my hobbies are saunas, driving and TSUTAYA SHARE LOUNGE.",
     ],
     other: { href: homePaths.ja, label: "日本語" },
