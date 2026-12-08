@@ -99,7 +99,7 @@ export const deadlockJimaku = {
     "Hono",
     "Qwen-Audio",
     "Perplexity Decider",
-    "Hy-MT2",
+    "Gemma 4",
   ],
 } satisfies App;
 
