@@ -3,7 +3,6 @@ import deadlockJimakuIcon from "@/assets/deadlock-jimaku.png";
 import deadlockJimakuShare from "@/assets/deadlock-jimaku-share.jpg";
 import drivecostIcon from "@/assets/drivecost.png";
 import myHomeIcon from "@/assets/my-home.png";
-import myHomeShare from "@/assets/my-home-share.png";
 import paylogIcon from "@/assets/paylog.png";
 import paylogShare from "@/assets/paylog-share.png";
 import pochicalIcon from "@/assets/pochical.png";
@@ -113,7 +112,6 @@ export const myHome = {
   href: "https://home.chiji.tech",
   repo: "https://github.com/Chiji1108/my-home",
   icon: myHomeIcon,
-  image: myHomeShare,
   badges: [
     "react-three-fiber",
     "three.js",
