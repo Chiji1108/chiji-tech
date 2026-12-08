@@ -10,6 +10,7 @@ interface Work {
 
 interface Home {
   appsTitle: string;
+  articlesTitle: string;
   description: string;
   details: string;
   imageAlt: (app: string) => string;
@@ -55,6 +56,7 @@ export const home: Record<Locale, Home> = {
     ],
     other: { href: homePaths.en, label: "English" },
     appsTitle: "個人開発",
+    articlesTitle: "記事",
     worksTitle: "CHIJI TECH 事業",
     details: "詳細を見る",
     imageAlt: (app) => `${app}の紹介画像`,
@@ -94,6 +96,7 @@ export const home: Record<Locale, Home> = {
     ],
     other: { href: homePaths.ja, label: "日本語" },
     appsTitle: "Personal projects",
+    articlesTitle: "Articles (Japanese)",
     worksTitle: "What I do as CHIJI TECH",
     details: "View details",
     imageAlt: (app) => `${app} preview image`,
