@@ -62,7 +62,7 @@ const text = home[locale];
             >
               {social.paths.map((d) => <path d={d} />)}
             </svg>
-            <span class="sr-only">{social.name}</span>
+            <span class="sr-only">{social.name} ({text.newTab})</span>
           </a>
         ))}
     </div>
@@ -115,6 +115,8 @@ const text = home[locale];
                     <a
                       class="rounded-full p-1.5 text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
                       href={app.repo}
+                      rel="noopener noreferrer"
+                      target="_blank"
                     >
                       <svg
                         aria-hidden="true"
@@ -125,7 +127,7 @@ const text = home[locale];
                       >
                         <path d={siGithub.path} />
                       </svg>
-                      <span class="sr-only">{text.repoLabel(app.name)}</span>
+                      <span class="sr-only">{text.repoLabel(app.name)} ({text.newTab})</span>
                     </a>
                   </div>
                   <PillLink
@@ -176,6 +178,20 @@ const text = home[locale];
                   {article.site} · {article.year}
                 </span>
               </span>
+              <svg
+                aria-hidden="true"
+                class="h-4 w-4 shrink-0 text-zinc-400 dark:text-zinc-500"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+              <span class="sr-only">({text.newTab})</span>
             </a>
           </li>
         ))}
