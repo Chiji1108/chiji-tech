@@ -43,6 +43,7 @@ const tags = [
   "Cloudflare",
   "Durable Objects",
   "Google Cloud",
+  "Kubernetes",
   "Expo",
   "SwiftUI",
   "Jetpack Compose",
