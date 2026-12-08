@@ -78,6 +78,7 @@ export const pochical = {
     "Durable Objects",
     "ConnectRPC",
     "Astro",
+    "TanStack Start",
   ],
 } satisfies App;
 
