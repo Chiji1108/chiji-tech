@@ -48,8 +48,10 @@ export const home: Record<Locale, Home> = {
     description:
       "身近な人の悩みを解決するサービス開発が生き甲斐のソフトウェアエンジニア",
     intro: [
-      "身近な人の悩みを解決するサービス開発が生き甲斐です。昔からモノづくりが好きで、それに関連した技術を学ぶことが趣味です。時々アウトプットもします。",
-      "あとサウナとシーシャとドライブが好きです。",
+      "身近な人の悩みを解決するサービス開発が生き甲斐です。",
+      "昔からモノづくりが好きで、それに関連した技術を学ぶことが趣味です。",
+      "ちなみに言語として一番美しいと思ってるのはSwiftです。",
+      "プログラミング以外の趣味はサウナとドライブとTSUTAYA SHARE LOUNGEです。",
     ],
     other: { href: homePaths.en, label: "English" },
     appsTitle: "個人開発",
@@ -85,8 +87,10 @@ export const home: Record<Locale, Home> = {
     description:
       "A software engineer who lives for building services that solve problems for the people close by",
     intro: [
-      "Building services that solve problems for the people around me is what I live for. I have always loved making things, and learning the technology behind them is my hobby. Now and then I write about it too.",
-      "I also love saunas, shisha and driving.",
+      "Building services that solve problems for the people around me is what I live for.",
+      "I have always loved making things, and learning the technology behind them is my hobby.",
+      "The language I find most beautiful, by the way, is Swift.",
+      "Outside of programming, my hobbies are saunas, driving and TSUTAYA SHARE LOUNGE.",
     ],
     other: { href: homePaths.ja, label: "日本語" },
     appsTitle: "Personal projects",
