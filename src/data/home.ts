@@ -71,7 +71,7 @@ export const home: Record<Locale, Home> = {
         title: "ソフトウェア開発",
         badge: "本業",
         description:
-          "学生の頃から趣味がソフトウェアサービス開発だったので、そのままお仕事になりました。Web系フルスタックエンジニアという形で、新規事業のゼロイチが得意です。ネイティブモバイルアプリ開発もします。個人開発からチーム開発、フロントエンド、バックエンド、インフラは勿論、要件定義からリファクタリング、エンジニア採用まで何でもやってましたが、やっぱり一番好きなのは、最新の技術を使ってみんなで気持ちよく開発することです。推しワードはless is moreとdeveloper experienceです。",
+          "学生の頃から趣味がソフトウェアサービス開発だったので、そのままお仕事になりました。Web系フルスタックエンジニアという形で、新規事業のゼロイチが得意です。これまでにEV充電サービスのバックエンドや、AIが電話対応するサービスの管理画面を作ってきました。ネイティブモバイルアプリ開発もします。個人開発からチーム開発、フロントエンド、バックエンド、インフラは勿論、要件定義からリファクタリング、エンジニア採用まで何でもやってましたが、やっぱり一番好きなのは、最新の技術を使ってみんなで気持ちよく開発することです。推しワードはless is moreとdeveloper experienceです。",
         tags,
       },
       {
@@ -112,7 +112,7 @@ export const home: Record<Locale, Home> = {
         title: "Software development",
         badge: "Main work",
         description:
-          "Building software services was my hobby as a student, and it simply became my job. I work as a full-stack web engineer and am at my best taking a new product from zero to one. I build native mobile apps too. I have done a bit of everything, from solo projects to team projects, across front end, back end and infrastructure, and from requirements through refactoring to hiring engineers. What I love most, though, is building with the latest technology in a way that feels good for the whole team. My favorite phrases are “less is more” and “developer experience.”",
+          "Building software services was my hobby as a student, and it simply became my job. I work as a full-stack web engineer and am at my best taking a new product from zero to one. So far I have built the backend of an EV charging service and the admin console of a service where AI answers the phone. I build native mobile apps too. I have done a bit of everything, from solo projects to team projects, across front end, back end and infrastructure, and from requirements through refactoring to hiring engineers. What I love most, though, is building with the latest technology in a way that feels good for the whole team. My favorite phrases are “less is more” and “developer experience.”",
         tags,
       },
       {
