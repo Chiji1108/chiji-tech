@@ -76,6 +76,12 @@ export const home: Record<Locale, Home> = {
         tags,
       },
       {
+        title: "業務アプリ開発",
+        badge: "副業",
+        description:
+          "ITの担当者がいない小さな事業者さん向けに、紙やExcelでやっている業務をアプリに置き換えてます。Web、スマホ、パソコン用のどれにするかは、使う場面に合わせて決めます。まず現場の方に今のやり方と困りごとを聞いて、早めに動くデモを作り、実際に触ってもらいながら決めていきます。たとえば、お客さんごとに形式が違うExcelを申請ソフト用のCSVに整える作業は、手作業で30分かかっていたものが10分になりました。公開後も、届いた要望をもとに改善を続けてます。",
+      },
+      {
         title: "ホームページ制作",
         badge: "副業",
         description:
@@ -115,6 +121,12 @@ export const home: Record<Locale, Home> = {
         description:
           "Building software services was my hobby as a student, and it simply became my job. I work as a full-stack web engineer and am at my best taking a new product from zero to one. So far I have built the backend of an EV charging service and the admin console of a service where AI answers the phone. I build native mobile apps too. I have done a bit of everything, from solo projects to team projects, across front end, back end and infrastructure, and from requirements through refactoring to hiring engineers. What I love most, though, is building with the latest technology in a way that feels good for the whole team. My favorite phrases are “less is more” and “developer experience.”",
         tags,
+      },
+      {
+        title: "Business apps",
+        badge: "Side work",
+        description:
+          "For small businesses with no IT staff, I replace work done on paper or in Excel with an app. Whether it runs on the web, a phone or a desktop depends on where it will be used. I start by asking the people who do the work how they do it today and what gets in their way, then build a working demo early, so that we decide while they try it. In one case, reformatting Excel files whose layout differs per customer into the CSV their filing software imports took 30 minutes by hand, and now takes 10. After release I keep improving the app from the requests that come in.",
       },
       {
         title: "Website production",
