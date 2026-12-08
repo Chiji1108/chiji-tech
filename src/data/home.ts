@@ -11,7 +11,7 @@ interface Work {
 interface Home {
   appsTitle: string;
   articlesTitle: string;
-  // The line and the mail button under the work cards.
+  // The line and the mail link under the work cards.
   contact: { lead: string; subject: string };
   description: string;
   details: string;
