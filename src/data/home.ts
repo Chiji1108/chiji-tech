@@ -12,7 +12,7 @@ interface Home {
   appsTitle: string;
   articlesTitle: string;
   // The line and the mail button under the work cards.
-  contact: { label: string; lead: string; subject: string };
+  contact: { lead: string; subject: string };
   description: string;
   details: string;
   imageAlt: (app: string) => string;
@@ -70,7 +70,6 @@ export const home: Record<Locale, Home> = {
     legal: "特定商取引法に基づく表記",
     contact: {
       lead: "お仕事のご相談はメールでお送りください。",
-      label: "メールで相談する",
       subject: "お仕事のご相談",
     },
     newTab: newTab.ja,
@@ -122,7 +121,6 @@ export const home: Record<Locale, Home> = {
     legal: "Legal notice (Japanese)",
     contact: {
       lead: "To talk about work, send me an email.",
-      label: "Email me",
       subject: "Work inquiry",
     },
     newTab: newTab.en,
