@@ -58,7 +58,7 @@ export const home: Record<Locale, Home> = {
       "身近な人の悩みを解決するサービス開発が生き甲斐です。",
       "昔からモノづくりが好きで、それに関連した技術を学ぶこともラブです。",
       "ちなみに言語として一番美しいと思ってるのはSwiftです。",
-      "開発以外の趣味はサウナとドライブとTSUTAYA SHARE LOUNGEです。",
+      "開発以外の趣味はサウナとドライブとシェアラウンジです。",
     ],
     other: { href: homePaths.en, label: "English" },
     appsTitle: "個人開発",
