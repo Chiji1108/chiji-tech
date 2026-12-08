@@ -7,6 +7,7 @@ import Section from "@/components/section.astro";
 import TextLink from "@/components/text-link.astro";
 import type { App } from "@/data/apps";
 import { CONTACT_EMAIL } from "@/data/contact";
+import { newTab } from "@/i18n";
 
 interface Props {
   app: App;
@@ -64,7 +65,7 @@ const { app, lead, store } = Astro.props;
         ))}
     </div>
     <a
-      aria-label={store.label}
+      aria-label={`${store.label} (${newTab.ja})`}
       class="mt-8 inline-flex transition-opacity hover:opacity-80"
       href={store.href}
       rel="noopener noreferrer"

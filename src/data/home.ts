@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n";
+import { type Locale, newTab } from "@/i18n";
 
 interface Work {
   badge: string;
@@ -16,7 +16,6 @@ interface Home {
   imageAlt: (app: string) => string;
   intro: string[];
   legal: string;
-  // Read out after the name of a link that opens in a new tab.
   newTab: string;
   // The link to the page in the other language.
   other: { href: string; label: string };
@@ -64,7 +63,7 @@ export const home: Record<Locale, Home> = {
     imageAlt: (app) => `${app}の紹介画像`,
     repoLabel: (app) => `${app}のGitHubリポジトリ`,
     legal: "特定商取引法に基づく表記",
-    newTab: "別タブで開く",
+    newTab: newTab.ja,
     works: [
       {
         title: "ソフトウェア開発",
@@ -105,7 +104,7 @@ export const home: Record<Locale, Home> = {
     imageAlt: (app) => `${app} preview image`,
     repoLabel: (app) => `${app} on GitHub`,
     legal: "Legal notice (Japanese)",
-    newTab: "opens in a new tab",
+    newTab: newTab.en,
     works: [
       {
         title: "Software development",
