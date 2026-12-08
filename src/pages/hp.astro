@@ -1,6 +1,7 @@
 ---
 import Card from "@/components/card.astro";
 import Definitions from "@/components/definitions.astro";
+import MailButton from "@/components/mail-button.astro";
 import Page from "@/components/page.astro";
 import PageHeader from "@/components/page-header.astro";
 import Section from "@/components/section.astro";
@@ -149,12 +150,10 @@ const note = "text-sm text-zinc-500 leading-relaxed dark:text-zinc-500";
         ご相談はメールでお送りください。2〜3営業日を目安にご返信します。
       </p>
       <div class="mt-4 flex flex-col gap-3 sm:flex-row">
-        <a
-          class="inline-flex items-center justify-center rounded-full bg-zinc-900 px-5 py-2.5 font-medium text-sm text-white shadow-sm hover:bg-zinc-800 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-200"
-          href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("ホームページ制作のご相談")}`}
-        >
-          メールで相談する
-        </a>
+        <MailButton
+          label="メールで相談する"
+          subject="ホームページ制作のご相談"
+        />
       </div>
     </Card>
   </Section>
