@@ -83,7 +83,7 @@ export const pochical = {
 } satisfies App;
 
 export const deadlockJimaku = {
-  name: "デドロ字幕",
+  name: "Deadlock字幕",
   summary: {
     ja: "Deadlockの配信に、ふりがな付きの字幕と翻訳を重ねられる配信者向けアプリです。",
     en: "An app for streamers that overlays captions with furigana and translations on Deadlock streams.",
