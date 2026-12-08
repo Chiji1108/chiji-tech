@@ -1,4 +1,6 @@
 ---
+import { newTab } from "@/i18n";
+
 interface Props {
   external?: boolean;
   href: string;
@@ -6,6 +8,8 @@ interface Props {
 }
 
 const { external = false, href, text } = Astro.props;
+// Every page that uses this is in Japanese.
+const newTabNote = newTab.ja;
 ---
 
 <a
@@ -15,4 +19,5 @@ const { external = false, href, text } = Astro.props;
   target={external ? "_blank" : undefined}
 >
   {text}
+  {external && <span class="sr-only">({newTabNote})</span>}
 </a>
