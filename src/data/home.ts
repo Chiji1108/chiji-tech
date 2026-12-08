@@ -51,7 +51,7 @@ export const home: Record<Locale, Home> = {
       "身近な人の悩みを解決するサービス開発が生き甲斐のソフトウェアエンジニア",
     intro: [
       "身近な人の悩みを解決するサービス開発が生き甲斐です。",
-      "昔からモノづくりが好きで、それに関連した技術を学ぶことが趣味です。",
+      "昔からモノづくりが好きで、それに関連した技術を学ぶこともラブです。",
       "ちなみに言語として一番美しいと思ってるのはSwiftです。",
       "開発以外の趣味はサウナとドライブとTSUTAYA SHARE LOUNGEです。",
     ],
@@ -92,7 +92,7 @@ export const home: Record<Locale, Home> = {
       "A software engineer who lives for building services that solve problems for the people close by",
     intro: [
       "Building services that solve problems for the people around me is what I live for.",
-      "I have always loved making things, and learning the technology behind them is my hobby.",
+      "I have always loved making things, and I love learning the technology behind them too.",
       "The language I find most beautiful, by the way, is Swift.",
       "Outside of development, my hobbies are saunas, driving and TSUTAYA SHARE LOUNGE.",
     ],
