@@ -33,6 +33,7 @@ const tags = [
   "Hono",
   "Convex",
   "Local-First",
+  "Clerk",
   "Vercel",
   "Cloudflare",
   "Durable Objects",
