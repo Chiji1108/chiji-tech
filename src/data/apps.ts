@@ -95,6 +95,7 @@ export const deadlockJimaku = {
   badges: [
     "Tauri",
     "Rust",
+    "axum",
     "Svelte 6",
     "Hono",
     "Qwen-Audio",
