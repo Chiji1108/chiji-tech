@@ -95,12 +95,13 @@ export const deadlockJimaku = {
   badges: [
     "Tauri",
     "Rust",
-    "Svelte",
-    "Astro",
+    "Svelte 6",
     "Hono",
     "Qwen-Audio",
     "Perplexity Decider",
     "Gemma 4",
+    "Astro",
+    "SvelteKit 3",
   ],
 } satisfies App;
 
