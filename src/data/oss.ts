@@ -11,6 +11,17 @@ export interface OssProject {
 
 export const ossProjects: OssProject[] = [
   {
+    name: "EmDash",
+    role: "contributor",
+    // The merged pull requests, which show the contribution better than the repository's front page.
+    href: "https://github.com/emdash-cms/emdash/pulls?q=is%3Apr+author%3AChiji1108+is%3Amerged",
+    summary: {
+      ja: "AstroベースのフルスタックなTypeScript製CMSです。管理画面の日本語訳や、フォームプラグインとAPIクライアントの修正を送ってます。",
+      en: "A full-stack TypeScript CMS based on Astro. I have sent the Japanese translation of its admin screens, and fixes to its forms plugin and API client.",
+    },
+    tags: ["TypeScript", "Astro", "i18n"],
+  },
+  {
     name: "emdash-plugin-cloudflare-analytics",
     role: "author",
     href: "https://github.com/Chiji1108/emdash-plugin-cloudflare-analytics",
@@ -29,16 +40,5 @@ export const ossProjects: OssProject[] = [
       en: "A SwiftUI library for building a calendar that looks the way you want. It supports infinite scrolling, month and week views, and calendars other than the Gregorian one.",
     },
     tags: ["Swift", "SwiftUI", "Swift Package"],
-  },
-  {
-    name: "EmDash",
-    role: "contributor",
-    // The merged pull requests, which show the contribution better than the repository's front page.
-    href: "https://github.com/emdash-cms/emdash/pulls?q=is%3Apr+author%3AChiji1108+is%3Amerged",
-    summary: {
-      ja: "AstroベースのフルスタックなTypeScript製CMSです。管理画面の日本語訳や、フォームプラグインとAPIクライアントの修正を送ってます。",
-      en: "A full-stack TypeScript CMS based on Astro. I have sent the Japanese translation of its admin screens, and fixes to its forms plugin and API client.",
-    },
-    tags: ["TypeScript", "Astro", "i18n"],
   },
 ];
