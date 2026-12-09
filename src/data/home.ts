@@ -1,3 +1,4 @@
+import type { OssProject } from "@/data/oss";
 import { type Locale, newTab } from "@/i18n";
 
 interface Work {
@@ -19,6 +20,8 @@ interface Home {
   intro: string[];
   legal: string;
   newTab: string;
+  ossRoles: Record<OssProject["role"], string>;
+  ossTitle: string;
   // The link to the page in the other language.
   other: { href: string; label: string };
   repoLabel: (app: string) => string;
@@ -66,6 +69,8 @@ export const home: Record<Locale, Home> = {
     ],
     other: { href: homePaths.en, label: "English" },
     appsTitle: "個人開発",
+    ossTitle: "OSS",
+    ossRoles: { author: "作者", contributor: "コントリビューター" },
     articlesTitle: "記事",
     worksTitle: "CHIJI TECH 事業",
     details: "詳細を見る",
@@ -117,6 +122,8 @@ export const home: Record<Locale, Home> = {
     ],
     other: { href: homePaths.ja, label: "日本語" },
     appsTitle: "Personal projects",
+    ossTitle: "Open source",
+    ossRoles: { author: "Author", contributor: "Contributor" },
     articlesTitle: "Articles (Japanese)",
     worksTitle: "What I do as CHIJI TECH",
     details: "View details",
