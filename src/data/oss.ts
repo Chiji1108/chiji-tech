@@ -36,8 +36,8 @@ export const ossProjects: OssProject[] = [
     role: "author",
     href: "https://github.com/Chiji1108/swiftui-calendar",
     summary: {
-      ja: "好きな見た目のカレンダーを組み立てられるSwiftUI向けのライブラリです。無限スクロール、月表示と週表示、グレゴリオ暦以外の暦に対応してます。",
-      en: "A SwiftUI library for building a calendar that looks the way you want. It supports infinite scrolling, month and week views, and calendars other than the Gregorian one.",
+      ja: "素のSwiftUIだけで作った、好きな見た目のカレンダーを組み立てられるライブラリです。無限スクロール、月表示と週表示、グレゴリオ暦以外の暦や週の開始曜日の変更に対応してます。",
+      en: "A calendar library made of plain SwiftUI, where every cell is your own view. It supports infinite scrolling, month and week views, and any calendar or first day of the week.",
     },
     tags: ["Swift", "SwiftUI", "Swift Package"],
   },
