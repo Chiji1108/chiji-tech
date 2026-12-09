@@ -16,8 +16,8 @@ export const ossProjects: OssProject[] = [
     // The merged pull requests, which show the contribution better than the repository's front page.
     href: "https://github.com/emdash-cms/emdash/pulls?q=is%3Apr+author%3AChiji1108+is%3Amerged",
     summary: {
-      ja: "AstroベースのフルスタックなTypeScript製CMSです。管理画面の日本語訳や、フォームプラグインとAPIクライアントの修正を送ってます。",
-      en: "A full-stack TypeScript CMS based on Astro. I have sent the Japanese translation of its admin screens, and fixes to its forms plugin and API client.",
+      ja: "AstroベースのフルスタックなTypeScript製CMSです。管理画面の日本語訳や、フォームプラグインとAPIクライアントの修正で貢献してます。",
+      en: "A full-stack TypeScript CMS based on Astro. I have contributed the Japanese translation of its admin screens, and fixes to its forms plugin and API client.",
     },
     tags: ["TypeScript", "Astro", "i18n"],
   },
