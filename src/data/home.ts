@@ -1,3 +1,4 @@
+import type { OssProject } from "@/data/oss";
 import { type Locale, newTab } from "@/i18n";
 
 interface Work {
@@ -19,6 +20,8 @@ interface Home {
   intro: string[];
   legal: string;
   newTab: string;
+  ossRoles: Record<OssProject["role"], string>;
+  ossTitle: string;
   // The link to the page in the other language.
   other: { href: string; label: string };
   repoLabel: (app: string) => string;
@@ -66,6 +69,8 @@ export const home: Record<Locale, Home> = {
     ],
     other: { href: homePaths.en, label: "English" },
     appsTitle: "個人開発",
+    ossTitle: "OSS",
+    ossRoles: { author: "作者", contributor: "コントリビューター" },
     articlesTitle: "記事",
     worksTitle: "CHIJI TECH 事業",
     details: "詳細を見る",
@@ -95,7 +100,7 @@ export const home: Record<Locale, Home> = {
         title: "ホームページ制作",
         badge: "副業",
         description:
-          "お知らせなどをお客さん自身で更新できる、小規模から中規模までのホームページ制作をしてます。更新の仕組みにはEmDashというオープンソースのCMSを使っていて、管理画面の日本語化などで開発にも参加してます。制作に付随するヒアリングから内容の提案など諸々全てやります。それだけでなくホームページに関連して、アクセス動画の制作や地図制作、はたまたイメージソングの音楽制作など何でもしてます。医療関係の方が多いです。",
+          "お知らせなどをお客さん自身で更新できる、小規模から中規模までのホームページ制作をしてます。更新の仕組みには、開発にも参加しているオープンソースのCMS「EmDash」を使ってます。制作に付随するヒアリングから内容の提案など諸々全てやります。それだけでなくホームページに関連して、アクセス動画の制作や地図制作、はたまたイメージソングの音楽制作など何でもしてます。医療関係の方が多いです。",
         cta: { label: "詳細を見る", href: "/hp" },
       },
       {
@@ -117,6 +122,8 @@ export const home: Record<Locale, Home> = {
     ],
     other: { href: homePaths.ja, label: "日本語" },
     appsTitle: "Personal projects",
+    ossTitle: "Open source",
+    ossRoles: { author: "Author", contributor: "Contributor" },
     articlesTitle: "Articles (Japanese)",
     worksTitle: "What I do as CHIJI TECH",
     details: "View details",
@@ -146,7 +153,7 @@ export const home: Record<Locale, Home> = {
         title: "Website production",
         badge: "Side work",
         description:
-          "I build small to mid-sized websites that clients can update themselves, for example to post news. The updating runs on EmDash, an open source CMS that I also contribute to, including the Japanese translation of its admin screens. I handle everything that comes with a site, from the first interview to proposing the content. I also take on whatever a site needs around it: directions videos, maps, even a theme song. Many of my clients work in healthcare.",
+          "I build small to mid-sized websites that clients can update themselves, for example to post news. The updating runs on EmDash, an open source CMS that I also contribute to. I handle everything that comes with a site, from the first interview to proposing the content. I also take on whatever a site needs around it: directions videos, maps, even a theme song. Many of my clients work in healthcare.",
         cta: { label: "View details (Japanese)", href: "/hp" },
       },
       {
