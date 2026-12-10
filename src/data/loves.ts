@@ -15,9 +15,7 @@ export const loves: Love[] = [
   },
   {
     category: "UI Components",
-    items: [
-      { name: "Vercel UI SDK", href: "https://github.com/vercel-labs/ui" },
-    ],
+    items: [{ name: "Vercel UI SDK", href: "https://ui-sdk.dev" }],
   },
   {
     category: "Backend",
@@ -27,11 +25,7 @@ export const loves: Love[] = [
     category: "Language",
     items: [
       { name: "Swift", href: "https://www.swift.org" },
-      // Not a language you can install: the one Ryan Carniato imagines in this article.
-      {
-        name: "ReactiveScript",
-        href: "https://dev.to/playfulprogramming/the-quest-for-reactivescript-3ka3",
-      },
+      { name: "ReactiveScript", href: "https://reactivescript.dev" },
     ],
   },
   {
