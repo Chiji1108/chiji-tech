@@ -19,6 +19,7 @@ interface Home {
   imageAlt: (app: string) => string;
   intro: string[];
   legal: string;
+  lovesTitle: string;
   newTab: string;
   ossRoles: Record<OssProject["role"], string>;
   ossTitle: string;
@@ -71,6 +72,7 @@ export const home: Record<Locale, Home> = {
     appsTitle: "個人開発",
     ossTitle: "OSS",
     ossRoles: { author: "作者", contributor: "コントリビューター" },
+    lovesTitle: "❤️リスト",
     articlesTitle: "記事",
     worksTitle: "CHIJI TECH 事業",
     details: "詳細を見る",
@@ -124,6 +126,7 @@ export const home: Record<Locale, Home> = {
     appsTitle: "Personal projects",
     ossTitle: "Open source",
     ossRoles: { author: "Author", contributor: "Contributor" },
+    lovesTitle: "❤️ list",
     articlesTitle: "Articles (Japanese)",
     worksTitle: "What I do as CHIJI TECH",
     details: "View details",
