@@ -27,7 +27,7 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "UI Components",
+    category: "UI",
     items: [
       {
         name: "Vercel UI SDK",
