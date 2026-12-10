@@ -1,48 +1,109 @@
 // The technology I am fond of, one row per kind. The names are the same in every language.
 export interface Love {
   category: string;
-  items: { href: string; name: string }[];
+  // `icon` is the site's own favicon, saved under public/loves.
+  items: { href: string; icon: string; name: string }[];
 }
 
 export const loves: Love[] = [
   {
     category: "Web",
-    items: [{ name: "Solid 2.0", href: "https://www.solidjs.com" }],
+    items: [
+      {
+        name: "Solid 2.0",
+        icon: "/loves/solid.svg",
+        href: "https://www.solidjs.com",
+      },
+    ],
   },
   {
     category: "CSS",
-    items: [{ name: "Panda CSS", href: "https://panda-css.com" }],
+    items: [
+      {
+        name: "Panda CSS",
+        icon: "/loves/panda-css.png",
+        href: "https://panda-css.com",
+      },
+    ],
   },
   {
-    category: "UI Components",
-    items: [{ name: "Vercel UI SDK", href: "https://ui-sdk.dev" }],
+    category: "UI",
+    items: [
+      {
+        name: "Vercel UI SDK",
+        icon: "/loves/ui-sdk.png",
+        href: "https://ui-sdk.dev",
+      },
+    ],
   },
   {
     category: "Backend",
-    items: [{ name: "ElysiaJS", href: "https://elysiajs.com" }],
+    items: [
+      {
+        name: "ElysiaJS",
+        icon: "/loves/elysia.png",
+        href: "https://elysiajs.com",
+      },
+    ],
   },
   {
     category: "Language",
-    items: [{ name: "Swift", href: "https://www.swift.org" }],
+    items: [
+      {
+        name: "Swift",
+        icon: "/loves/swift.png",
+        href: "https://www.swift.org",
+      },
+    ],
   },
   {
     category: "PaaS",
-    items: [{ name: "Cloudflare", href: "https://workers.cloudflare.com" }],
+    items: [
+      {
+        name: "Cloudflare",
+        icon: "/loves/cloudflare.svg",
+        href: "https://workers.cloudflare.com",
+      },
+    ],
   },
   {
     category: "BaaS",
-    items: [{ name: "Convex", href: "https://www.convex.dev" }],
+    items: [
+      {
+        name: "Convex",
+        icon: "/loves/convex.png",
+        href: "https://www.convex.dev",
+      },
+    ],
   },
   {
     category: "DBaaS",
-    items: [{ name: "SurrealDB Earth", href: "https://surrealdb.com/earth" }],
+    items: [
+      {
+        name: "SurrealDB Earth",
+        icon: "/loves/surrealdb-earth.svg",
+        href: "https://surrealdb.com/earth",
+      },
+    ],
   },
   {
     category: "Analytics",
-    items: [{ name: "PostHog", href: "https://posthog.com" }],
+    items: [
+      {
+        name: "PostHog",
+        icon: "/loves/posthog.svg",
+        href: "https://posthog.com",
+      },
+    ],
   },
   {
     category: "Local-First",
-    items: [{ name: "Jazz.tools", href: "https://jazz.tools" }],
+    items: [
+      {
+        name: "Jazz.tools",
+        icon: "/loves/jazz.png",
+        href: "https://jazz.tools",
+      },
+    ],
   },
 ];

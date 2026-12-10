@@ -239,11 +239,20 @@ const contactHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(text.c
             <dd class="flex flex-wrap gap-x-4 gap-y-1">
               {love.items.map((item) => (
                   <a
-                    class="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-500 dark:text-zinc-100 dark:decoration-zinc-700 dark:hover:decoration-zinc-500"
+                    class="inline-flex items-center gap-2 font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-500 dark:text-zinc-100 dark:decoration-zinc-700 dark:hover:decoration-zinc-500"
                     href={item.href}
                     rel="noopener noreferrer"
                     target="_blank"
                   >
+                    <img
+                      alt=""
+                      class="h-5 w-5 shrink-0 rounded"
+                      decoding="async"
+                      height="20"
+                      loading="lazy"
+                      src={item.icon}
+                      width="20"
+                    />
                     {item.name}
                     <span class="sr-only">({text.newTab})</span>
                   </a>
