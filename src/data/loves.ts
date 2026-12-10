@@ -56,4 +56,14 @@ export const loves: Love[] = [
       },
     ],
   },
+  {
+    category: "Local-First",
+    items: [
+      {
+        name: "Jazz.tools",
+        icon: "/loves/jazz.png",
+        href: "https://jazz.tools",
+      },
+    ],
+  },
 ];

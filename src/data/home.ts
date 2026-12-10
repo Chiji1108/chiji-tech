@@ -43,7 +43,6 @@ const tags = [
   "Prisma",
   "Convex",
   "Local-First",
-  "Jazz",
   "Clerk",
   "Better Auth",
   "Vercel",
