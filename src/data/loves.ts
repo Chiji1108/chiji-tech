@@ -47,16 +47,6 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "PaaS",
-    items: [
-      {
-        name: "Cloudflare",
-        icon: "/loves/cloudflare.svg",
-        href: "https://workers.cloudflare.com",
-      },
-    ],
-  },
-  {
     category: "DBaaS",
     items: [
       {
