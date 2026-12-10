@@ -38,7 +38,7 @@ export const loves: Love[] = [
   },
   {
     category: "DBaaS",
-    items: [{ name: "SurrealDB Earth", href: "https://surrealdb.com" }],
+    items: [{ name: "SurrealDB Earth", href: "https://surrealdb.com/earth" }],
   },
   {
     category: "Analytics",
