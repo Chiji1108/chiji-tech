@@ -45,6 +45,7 @@ const tags = [
   "Local-First",
   "Jazz",
   "Clerk",
+  "Better Auth",
   "Vercel",
   "Cloudflare",
   "Durable Objects",

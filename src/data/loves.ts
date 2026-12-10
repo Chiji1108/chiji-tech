@@ -37,32 +37,12 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "Auth",
-    items: [
-      {
-        name: "Better Auth",
-        icon: "/loves/better-auth.svg",
-        href: "https://better-auth.com",
-      },
-    ],
-  },
-  {
     category: "Language",
     items: [
       {
         name: "Swift",
         icon: "/loves/swift.png",
         href: "https://www.swift.org",
-      },
-    ],
-  },
-  {
-    category: "PaaS",
-    items: [
-      {
-        name: "Cloudflare",
-        icon: "/loves/cloudflare.svg",
-        href: "https://workers.cloudflare.com",
       },
     ],
   },
