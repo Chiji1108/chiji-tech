@@ -23,10 +23,7 @@ export const loves: Love[] = [
   },
   {
     category: "Language",
-    items: [
-      { name: "Swift", href: "https://www.swift.org" },
-      { name: "ReactiveScript", href: "https://reactivescript.dev" },
-    ],
+    items: [{ name: "Swift", href: "https://www.swift.org" }],
   },
   {
     category: "PaaS",
