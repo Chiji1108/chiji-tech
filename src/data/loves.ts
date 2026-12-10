@@ -37,12 +37,12 @@ export const loves: Love[] = [
     items: [{ name: "Convex", href: "https://www.convex.dev" }],
   },
   {
-    category: "Analytics",
-    items: [{ name: "PostHog", href: "https://posthog.com" }],
+    category: "DBaaS",
+    items: [{ name: "SurrealDB Earth", href: "https://surrealdb.com" }],
   },
   {
-    category: "Graph DB",
-    items: [{ name: "SurrealDB", href: "https://surrealdb.com" }],
+    category: "Analytics",
+    items: [{ name: "PostHog", href: "https://posthog.com" }],
   },
   {
     category: "Local-First",
