@@ -1,4 +1,5 @@
 // The technology I am fond of, one row per kind. The names are the same in every language.
+// `loves` is what I mean to keep building with; `crushes` is what I like without that commitment.
 export interface Love {
   category: string;
   // `icon` is the site's own favicon, saved under public/loves.
@@ -37,16 +38,6 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "Backend",
-    items: [
-      {
-        name: "ElysiaJS",
-        icon: "/loves/elysia.png",
-        href: "https://elysiajs.com",
-      },
-    ],
-  },
-  {
     category: "Auth",
     items: [
       {
@@ -77,22 +68,35 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "BaaS",
-    items: [
-      {
-        name: "Convex",
-        icon: "/loves/convex.png",
-        href: "https://www.convex.dev",
-      },
-    ],
-  },
-  {
     category: "DBaaS",
     items: [
       {
         name: "SurrealDB Earth",
         icon: "/loves/surrealdb-earth.svg",
         href: "https://surrealdb.com/earth",
+      },
+    ],
+  },
+];
+
+export const crushes: Love[] = [
+  {
+    category: "Backend",
+    items: [
+      {
+        name: "ElysiaJS",
+        icon: "/loves/elysia.png",
+        href: "https://elysiajs.com",
+      },
+    ],
+  },
+  {
+    category: "BaaS",
+    items: [
+      {
+        name: "Convex",
+        icon: "/loves/convex.png",
+        href: "https://www.convex.dev",
       },
     ],
   },

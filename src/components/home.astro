@@ -9,7 +9,7 @@ import { apps } from "@/data/apps";
 import { articles } from "@/data/articles";
 import { CONTACT_EMAIL } from "@/data/contact";
 import { home, homePaths } from "@/data/home";
-import { loves } from "@/data/loves";
+import { crushes, loves } from "@/data/loves";
 import { ossProjects } from "@/data/oss";
 import { socials } from "@/data/socials";
 import type { Locale } from "@/i18n";
@@ -230,37 +230,48 @@ const contactHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(text.c
       {text.lovesTitle}
     </h2>
 
-    <dl
-      class="grid grid-cols-[auto_1fr] items-baseline gap-x-6 gap-y-3 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900"
+    <div
+      class="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900"
     >
-      {loves.map((love) => (
+      {[{ rows: loves }, { rows: crushes, title: text.crushesTitle }].map((group) => (
           <>
-            <dt class="font-mono text-xs text-zinc-500">{love.category}</dt>
-            <dd class="flex flex-wrap gap-x-4 gap-y-1">
-              {love.items.map((item) => (
-                  <a
-                    class="inline-flex items-center gap-2 font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-500 dark:text-zinc-100 dark:decoration-zinc-700 dark:hover:decoration-zinc-500"
-                    href={item.href}
-                    rel="noopener noreferrer"
-                    target="_blank"
-                  >
-                    <img
-                      alt=""
-                      class="h-5 w-5 shrink-0 rounded"
-                      decoding="async"
-                      height="20"
-                      loading="lazy"
-                      src={item.icon}
-                      width="20"
-                    />
-                    {item.name}
-                    <span class="sr-only">({text.newTab})</span>
-                  </a>
-                ))}
-            </dd>
+            {group.title && (
+              <h3 class="mt-5 mb-4 border-zinc-200 border-t pt-5 font-semibold text-sm text-zinc-900 dark:border-zinc-800 dark:text-zinc-100">
+                {group.title}
+              </h3>
+            )}
+            <dl class="grid grid-cols-[6.5rem_1fr] items-baseline gap-y-3">
+          {group.rows.map((love) => (
+              <>
+                <dt class="font-mono text-xs text-zinc-500">{love.category}</dt>
+                <dd class="flex flex-wrap gap-x-4 gap-y-1">
+                  {love.items.map((item) => (
+                      <a
+                        class="inline-flex items-center gap-2 font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-500 dark:text-zinc-100 dark:decoration-zinc-700 dark:hover:decoration-zinc-500"
+                        href={item.href}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        <img
+                          alt=""
+                          class="h-5 w-5 shrink-0 rounded"
+                          decoding="async"
+                          height="20"
+                          loading="lazy"
+                          src={item.icon}
+                          width="20"
+                        />
+                        {item.name}
+                        <span class="sr-only">({text.newTab})</span>
+                      </a>
+                    ))}
+                </dd>
+              </>
+            ))}
+            </dl>
           </>
         ))}
-    </dl>
+    </div>
   </section>
 
   <section class="mt-16">
