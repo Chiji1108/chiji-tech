@@ -27,7 +27,7 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "CSS",
+    category: "Styling",
     items: [
       {
         name: "Panda CSS",
