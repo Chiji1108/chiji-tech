@@ -37,16 +37,6 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "Backend",
-    items: [
-      {
-        name: "ElysiaJS",
-        icon: "/loves/elysia.png",
-        href: "https://elysiajs.com",
-      },
-    ],
-  },
-  {
     category: "Auth",
     items: [
       {
@@ -77,42 +67,12 @@ export const loves: Love[] = [
     ],
   },
   {
-    category: "BaaS",
-    items: [
-      {
-        name: "Convex",
-        icon: "/loves/convex.png",
-        href: "https://www.convex.dev",
-      },
-    ],
-  },
-  {
     category: "DBaaS",
     items: [
       {
         name: "SurrealDB Earth",
         icon: "/loves/surrealdb-earth.svg",
         href: "https://surrealdb.com/earth",
-      },
-    ],
-  },
-  {
-    category: "Analytics",
-    items: [
-      {
-        name: "PostHog",
-        icon: "/loves/posthog.svg",
-        href: "https://posthog.com",
-      },
-    ],
-  },
-  {
-    category: "Local-First",
-    items: [
-      {
-        name: "Jazz.tools",
-        icon: "/loves/jazz.png",
-        href: "https://jazz.tools",
       },
     ],
   },
