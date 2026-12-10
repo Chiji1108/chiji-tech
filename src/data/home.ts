@@ -14,8 +14,6 @@ interface Home {
   articlesTitle: string;
   // The line and the mail link under the work cards.
   contact: { lead: string; subject: string };
-  // The heading of the second, less committed group under `lovesTitle`.
-  crushesTitle: string;
   description: string;
   details: string;
   imageAlt: (app: string) => string;
@@ -74,7 +72,6 @@ export const home: Record<Locale, Home> = {
     ossTitle: "OSS",
     ossRoles: { author: "作者", contributor: "コントリビューター" },
     lovesTitle: "In ❤️ with",
-    crushesTitle: "Crushing on",
     articlesTitle: "記事",
     worksTitle: "CHIJI TECH 事業",
     details: "詳細を見る",
@@ -128,7 +125,6 @@ export const home: Record<Locale, Home> = {
     ossTitle: "Open source",
     ossRoles: { author: "Author", contributor: "Contributor" },
     lovesTitle: "In ❤️ with",
-    crushesTitle: "Crushing on",
     articlesTitle: "Articles (Japanese)",
     worksTitle: "What I do as CHIJI TECH",
     details: "View details",
