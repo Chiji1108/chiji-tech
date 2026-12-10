@@ -9,6 +9,7 @@ import { apps } from "@/data/apps";
 import { articles } from "@/data/articles";
 import { CONTACT_EMAIL } from "@/data/contact";
 import { home, homePaths } from "@/data/home";
+import { loves } from "@/data/loves";
 import { ossProjects } from "@/data/oss";
 import { socials } from "@/data/socials";
 import type { Locale } from "@/i18n";
@@ -220,6 +221,37 @@ const contactHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(text.c
           </li>
         ))}
     </ul>
+  </section>
+
+  <section class="mt-16">
+    <h2
+      class="mb-8 text-center font-semibold text-lg text-zinc-900 tracking-tight dark:text-zinc-100"
+    >
+      {text.lovesTitle}
+    </h2>
+
+    <dl
+      class="grid grid-cols-[auto_1fr] items-baseline gap-x-6 gap-y-3 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900"
+    >
+      {loves.map((love) => (
+          <>
+            <dt class="font-mono text-xs text-zinc-500">{love.category}</dt>
+            <dd class="flex flex-wrap gap-x-4 gap-y-1">
+              {love.items.map((item) => (
+                  <a
+                    class="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-500 dark:text-zinc-100 dark:decoration-zinc-700 dark:hover:decoration-zinc-500"
+                    href={item.href}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    {item.name}
+                    <span class="sr-only">({text.newTab})</span>
+                  </a>
+                ))}
+            </dd>
+          </>
+        ))}
+    </dl>
   </section>
 
   <section class="mt-16">
