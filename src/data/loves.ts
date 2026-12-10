@@ -7,6 +7,16 @@ export interface Love {
 
 export const loves: Love[] = [
   {
+    category: "Language",
+    items: [
+      {
+        name: "Swift",
+        icon: "/loves/swift.png",
+        href: "https://www.swift.org",
+      },
+    ],
+  },
+  {
     category: "Web",
     items: [
       {
@@ -33,16 +43,6 @@ export const loves: Love[] = [
         name: "Vercel UI SDK",
         icon: "/loves/ui-sdk.png",
         href: "https://ui-sdk.dev",
-      },
-    ],
-  },
-  {
-    category: "Language",
-    items: [
-      {
-        name: "Swift",
-        icon: "/loves/swift.png",
-        href: "https://www.swift.org",
       },
     ],
   },
