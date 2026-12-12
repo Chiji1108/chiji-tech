@@ -41,4 +41,14 @@ export const ossProjects: OssProject[] = [
     },
     tags: ["Swift", "SwiftUI", "Swift Package"],
   },
+  {
+    name: "Mofu Sync",
+    role: "author",
+    href: "https://github.com/Chiji1108/mofu-sync",
+    summary: {
+      ja: "Durable ObjectsのSQLiteと端末のSQLiteを同期する、ローカルファーストな同期レイヤーです。DrizzleやSQLiteData、Room、SeaORMをそのまま使える形を目指してます。いまは設計と仕様を書いている段階で、実装はこれからです。",
+      en: "A local-first sync layer between the SQLite in a Cloudflare Durable Object and the SQLite on the device, meant to sit inside Drizzle, SQLiteData, Room or SeaORM. I am writing the design and the protocol now; nothing is implemented yet.",
+    },
+    tags: ["Local-First", "Durable Objects", "SQLite"],
+  },
 ];
