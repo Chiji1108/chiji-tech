@@ -152,8 +152,8 @@ export const myHome = {
 export const apps: App[] = [
   pochical,
   deadlockJimaku,
-  paylog,
   mofuSync,
+  paylog,
   myHome,
   drivecost,
 ];
