@@ -2,8 +2,6 @@ import type { ImageMetadata } from "astro";
 import deadlockJimakuIcon from "@/assets/deadlock-jimaku.png";
 import deadlockJimakuShare from "@/assets/deadlock-jimaku-share.jpg";
 import drivecostIcon from "@/assets/drivecost.png";
-import mofuSyncIcon from "@/assets/mofu-sync.png";
-import mofuSyncShare from "@/assets/mofu-sync-share.png";
 import myHomeIcon from "@/assets/my-home.png";
 import paylogIcon from "@/assets/paylog.png";
 import paylogShare from "@/assets/paylog-share.png";
@@ -108,28 +106,6 @@ export const deadlockJimaku = {
   ],
 } satisfies App;
 
-export const mofuSync = {
-  name: "Mofu Sync",
-  summary: {
-    ja: "Durable ObjectsのSQLiteと端末のSQLiteを同期する、ローカルファーストな同期レイヤーです。DrizzleやSQLiteData、Room、SeaORMをそのまま使える形を目指してます。いまは設計と仕様を書いている段階で、実装はこれからです。",
-    en: "A local-first sync layer between the SQLite in a Cloudflare Durable Object and the SQLite on the device, meant to sit inside Drizzle, SQLiteData, Room or SeaORM. I am writing the design and the protocol now; nothing is implemented yet.",
-  },
-  href: "https://mofusync.dev",
-  repo: "https://github.com/Chiji1108/mofu-sync",
-  icon: mofuSyncIcon,
-  image: mofuSyncShare,
-  badges: [
-    "Local-First",
-    "Durable Objects",
-    "SQLite",
-    "Drizzle",
-    "SQLiteData",
-    "Room",
-    "SeaORM",
-    "TanStack Start",
-  ],
-} satisfies App;
-
 export const myHome = {
   name: "My Home",
   summary: {
@@ -152,7 +128,6 @@ export const myHome = {
 export const apps: App[] = [
   pochical,
   deadlockJimaku,
-  mofuSync,
   paylog,
   myHome,
   drivecost,
